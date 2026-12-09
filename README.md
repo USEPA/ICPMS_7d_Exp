@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Description
 Code for data import, munging, and Bayesian models used for analysis of ICP-MS data presented in "Evaluation of a ½ mass M2+ interference correction approach for ICP-MS using both single and multi-lab data" at the 2024 Winter Conference on Plasma Spectrochemistry by R. A. Wilson, R. W. Martin, K. Kovalcik, P.A. Cree, K.M. Kubachka, and J.T. Creed.
 
